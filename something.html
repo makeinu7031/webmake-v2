@@ -2,38 +2,43 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Something | makeinu7031</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Something</title>
   <link rel="stylesheet" href="assets/css/style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Syne:wght@600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
   <header class="header">
-    <nav class="nav">
-      <a href="index.html" class="logo">makeinu7031</a>
-      <button class="burger" aria-label="メニュー" aria-expanded="false">
+    <nav class="nav" aria-label="メインメニュー">
+      <a href="index.html" class="logo">
+        <img src="assets/images/content/title.png" alt="" class="logo__img" width="120" height="34" decoding="async">
+      </a>
+      <button type="button" class="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="site-nav">
         <span></span><span></span><span></span>
       </button>
-      <ul class="nav-links">
+      <ul class="nav-links" id="site-nav">
         <li><a href="index.html">Home</a></li>
-        <li><a href="aboutme.html">About</a></li>
-        <li><a href="something.html" class="active">Something</a></li>
+        <li><a href="aboutme.html">About Me</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <section class="fun fade-in">
-      <h1>Something</h1>
+  <main id="main" class="main--fun">
+    <section class="fun" aria-labelledby="something-title">
+      <p class="section-kicker">Extra</p>
+      <h1 class="profile__title" id="something-title">Something</h1>
       <div class="cat-container">
-        <img src="assets/images/content/cat.gif" alt="cat" class="cat-img" onerror="this.alt='猫の画像をコピーしてください'">
+        <img src="assets/images/content/cat.gif" alt="猫のアニメーション" class="cat-img" width="280" height="280" loading="lazy" decoding="async">
       </div>
-      <p>元サイトの猫GIFをそのまま継承しています。</p>
+      <p class="fun__note">元サイトの猫 GIF をそのまま継承しています。</p>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 makeinu7031</p>
+    <p><small>&copy; 2026</small></p>
   </footer>
 
   <script src="assets/js/main.js"></script>
